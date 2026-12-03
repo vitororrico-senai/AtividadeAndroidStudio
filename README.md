@@ -25,3 +25,6 @@ Third (ThirdActivity), com launcher
 Geral
 - As três Activities devem estar registradas no AndroidManifest.xml.
 - O app não pode fechar sozinho em nenhum dos fluxos.
+
+- #Desenvolvido por Vitor Antenor de Oliveira Orrico
+- TURMA: G101662 / Senai
